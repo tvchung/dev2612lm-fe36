@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Đăng ký khóa học Frontend</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 640px; margin: 0 auto; padding: 16px; }
+    table { border-collapse: collapse; width: 100%; }
+    th, td { border: 1px solid #888; padding: 8px 10px; text-align: left; }
+    th { background: #FAF3F8; }
+    caption { font-weight: 700; padding: 8px; }
+    table { margin-bottom: 16px; }
+    fieldset { border: 1px solid #999; border-radius: 8px; margin-bottom: 12px; }
+    input, select, textarea, button { font: inherit; padding: 4px 8px; margin: 4px 0; }
+  </style>
+</head>
+<body>
+<main>
+<h1>Đăng ký khóa học Frontend</h1>
+<table>
+  <caption>Khóa học đang mở</caption>
+  <thead>
+    <tr><th scope="col">Khóa</th><th scope="col">Số giờ</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>HTML5</td><td>12</td></tr>
+    <tr><td>CSS3</td><td>12</td></tr>
+  </tbody>
+</table>
+
+<form method="get">
+  <fieldset>
+    <legend>Thông tin cá nhân</legend>
+    <label>Họ tên <input name="hoten" required></label><br>
+    <label>Email <input type="email" name="email" required></label><br>
+    <label>Điện thoại
+      <input type="tel" name="phone" required pattern="0[0-9]{9}"></label>
+  </fieldset>
+
+  <fieldset>
+    <legend>Đăng ký</legend>
+    <label>Khóa
+      <select name="khoa" required>
+        <option value="">-- Chọn --</option>
+        <option value="html">HTML5</option>
+      </select>
+    </label>
+    <fieldset>
+      <legend>Hình thức</legend>
+      <label><input type="radio" name="mode" value="off" required> Tại lớp</label>
+      <label><input type="radio" name="mode" value="on"> Trực tuyến</label>
+    </fieldset>
+    <label><input type="checkbox" name="ok" required> Đồng ý quy định</label>
+  </fieldset>
+  <button type="submit">Đăng ký</button>
+</form>
+</main>
+</body>
+</html>

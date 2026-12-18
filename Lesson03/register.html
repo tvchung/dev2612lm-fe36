@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Đăng ký học viên</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 640px; margin: 0 auto; padding: 16px; }
+    fieldset { border: 1px solid #999; border-radius: 8px; margin-bottom: 12px; }
+    input, select, textarea, button { font: inherit; padding: 4px 8px; margin: 4px 0; }
+  </style>
+</head>
+<body>
+<main>
+<h1>Đăng ký học viên</h1>
+<form method="get">
+  <fieldset>
+    <legend>Thông tin cá nhân</legend>
+    <label for="hoten">Họ tên</label>
+    <input id="hoten" name="hoten"><br>
+    <label for="email">Email</label>
+    <input type="email" id="email" name="email"><br>
+    <label for="mk">Mật khẩu</label>
+    <input type="password" id="mk" name="matkhau"><br>
+    <label for="sdt">Điện thoại</label>
+    <input type="tel" id="sdt" name="sdt"><br>
+    <label for="ns">Ngày sinh</label>
+    <input type="date" id="ns" name="ngaysinh">
+  </fieldset>
+
+  <fieldset>
+    <legend>Khóa học</legend>
+    <label for="khoa">Chọn khóa</label>
+    <select id="khoa" name="khoa">
+      <option value="">-- Chọn --</option>
+      <optgroup label="Frontend">
+        <option value="html">HTML5</option>
+        <option value="css">CSS3</option>
+      </optgroup>
+    </select><br>
+    <label for="gio">Số giờ tự học mỗi tuần</label>
+    <input type="number" id="gio" name="gio" value="6"><br>
+    <label for="tt">Mức tự tin</label>
+    <input type="range" id="tt" name="tutin" min="0" max="10"><br>
+    <label for="mau">Màu yêu thích</label>
+    <input type="color" id="mau" name="mau" value="#7a1f5c">
+  </fieldset>
+
+  <fieldset>
+    <legend>Hình thức học</legend>
+    <label><input type="radio" name="hinhthuc" value="lop" checked> Tại lớp</label>
+    <label><input type="radio" name="hinhthuc" value="online"> Trực tuyến</label>
+  </fieldset>
+
+  <fieldset>
+    <legend>Em đã biết</legend>
+    <label><input type="checkbox" name="biet" value="html"> HTML</label>
+    <label><input type="checkbox" name="biet" value="git"> Git</label>
+  </fieldset>
+
+  <label for="gc">Ghi chú</label><br>
+  <textarea id="gc" name="ghichu" rows="3" cols="40"></textarea>
+  <input type="hidden" name="nguon" value="web"><br>
+  <button type="submit">Đăng ký</button>
+  <button type="reset">Nhập lại</button>
+</form>
+</main>
+</body>
+</html>

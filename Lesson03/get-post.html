@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>So sánh GET và POST</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 640px; margin: 0 auto; padding: 16px; }
+    fieldset { border: 1px solid #999; border-radius: 8px; margin-bottom: 12px; }
+    input, select, textarea, button { font: inherit; padding: 4px 8px; margin: 4px 0; }
+  </style>
+</head>
+<body>
+<main>
+<h1>So sánh GET và POST</h1>
+<form method="get">
+  <label for="tk">Từ khóa tìm kiếm</label>
+  <input id="tk" name="q">
+  <button type="submit">Tìm (GET)</button>
+</form>
+
+<form method="post">
+  <label for="gc">Ghi chú</label>
+  <input id="gc" name="ghichu">
+  <button type="submit">Gửi (POST)</button>
+</form>
+</main>
+</body>
+</html>

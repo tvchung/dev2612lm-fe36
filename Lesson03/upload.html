@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nộp CV</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 640px; margin: 0 auto; padding: 16px; }
+    fieldset { border: 1px solid #999; border-radius: 8px; margin-bottom: 12px; }
+    input, select, textarea, button { font: inherit; padding: 4px 8px; margin: 4px 0; }
+  </style>
+</head>
+<body>
+<main>
+<h1>Nộp CV</h1>
+<form action="/nop-cv" method="post" enctype="multipart/form-data"
+      autocomplete="on" target="_blank">
+  <label for="ten">Họ tên</label>
+  <input id="ten" name="ten" autocomplete="name"><br>
+  <label for="cv">Tệp CV (PDF)</label>
+  <input type="file" id="cv" name="cv" accept=".pdf"><br>
+  <button type="submit">Nộp</button>
+</form>
+</main>
+</body>
+</html>

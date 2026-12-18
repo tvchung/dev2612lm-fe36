@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tạo tài khoản</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 640px; margin: 0 auto; padding: 16px; }
+    fieldset { border: 1px solid #999; border-radius: 8px; margin-bottom: 12px; }
+    input, select, textarea, button { font: inherit; padding: 4px 8px; margin: 4px 0; }
+  </style>
+</head>
+<body>
+<main>
+<h1>Tạo tài khoản</h1>
+<form method="get">
+  <label for="user">Tên đăng nhập</label>
+  <input id="user" name="user" required
+         pattern="[a-z0-9_]{4,20}" aria-describedby="goi-y">
+  <p id="goi-y">4–20 ký tự: chữ thường, số hoặc dấu gạch dưới.</p>
+  <label for="email">Email</label>
+  <input type="email" id="email" name="email" required><br>
+  <label for="mk">Mật khẩu</label>
+  <input type="password" id="mk" name="mk" required
+         minlength="8" autocomplete="new-password"><br>
+  <label for="tuoi">Tuổi</label>
+  <input type="number" id="tuoi" name="tuoi" min="16" max="60" step="1"><br>
+  <label for="ma">Mã lớp (đã cấp sẵn)</label>
+  <input id="ma" name="malop" value="FE2026" readonly><br>
+  <label><input type="checkbox" name="dongy" required> Đồng ý điều khoản</label><br>
+  <button type="submit">Tạo tài khoản</button>
+</form>
+</main>
+</body>
+</html>
